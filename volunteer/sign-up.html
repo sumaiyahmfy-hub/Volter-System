@@ -16,11 +16,11 @@
       <span>Volun <b>Track</b></span>
     </div>
     <div class="hero-body">
-      <div class="tag">🎓 Northbridge University</div>
+      <div class="tag">Malaysian Volunteer Centre</div>
       <h1>Give your time.<br>Grow your impact.</h1>
-      <p>Connect with meaningful causes, build new skills, and turn your university years into lasting change.</p>
+      <p>Connect with meaningful causes, build new skills, and turn your years into lasting change.</p>
       <div class="stats">
-        <div><strong>250</strong><span>student volunteers</span></div>
+        <div><strong>250</strong><span>volunteers</span></div>
         <div><strong>8</strong><span>community programs</span></div>
         <div><strong>1,240</strong><span>hours of impact</span></div>
       </div>
@@ -28,13 +28,13 @@
   </aside>
 
   <main class="main">
-    <div class="top"><span>University Volunteer Portal</span><a href="login.html">Need help?</a></div>
+    <div class="top"><span>Malaysian Volunteer Portal</span><a href="login.html">Need help?</a></div>
     <div class="center">
 
       <section class="view active" id="signup">
         <div class="eyebrow">Join the community</div>
         <h2>Create your account.</h2>
-        <p class="sub">Sign up with your university email to start volunteering today.</p>
+        <p class="sub">Sign up with your email to start volunteering today.</p>
         <div class="card">
           <form id="signForm" novalidate>
             <div class="row2">
@@ -44,14 +44,14 @@
                 <input id="sname" type="text" placeholder="Aisha Rahman" autocomplete="name"></div>
               </div>
               <div>
-                <label for="sid">Student ID</label>
+                <label for="sid">User ID</label>
                 <div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h8"/></svg>
-                <input id="sid" type="text" placeholder="2024123456"></div>
+                <input id="sid" type="text" placeholder="xxxxxx-xx-xxxx"></div>
               </div>
             </div>
-            <label for="semail">University email</label>
+            <label for="semail">Email</label>
             <div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <input id="semail" type="email" placeholder="name@northbridge.edu" autocomplete="email"></div>
+              <input id="semail" type="email" placeholder="name@gmail.com" autocomplete="email"></div>
             <div class="row2">
               <div>
                 <label for="spass">Password</label>
@@ -70,12 +70,12 @@
             <div class="msg" id="smsg"></div>
           </form>
           <p class="alt">Already have an account? <a class="link" href="login.html">Log in</a></p>
-          <div class="secure">🛡️ Secure access with your university credentials</div>
+          <!-- <div class="secure">🛡️ Secure access with your university credentials</div> -->
         </div>
       </section>
 
     </div>
-    <div class="foot">© 2026 Northbridge University · Privacy policy · Terms of use</div>
+    <div class="foot">© 2026 Malaysian Volunteer Centre · Privacy policy · Terms of use</div>
   </main>
 </div>
 
@@ -93,8 +93,8 @@
     e.preventDefault();
     var m=document.getElementById('smsg');
     if(!document.getElementById('sname').value.trim()) return show(m,'err','Please enter your full name.');
-    if(!document.getElementById('sid').value.trim()) return show(m,'err','Please enter your student ID.');
-    if(!re.test(document.getElementById('semail').value)) return show(m,'err','Please enter a valid university email.');
+    if(!document.getElementById('sid').value.trim()) return show(m,'err','Please enter your ID.');
+    if(!re.test(document.getElementById('semail').value)) return show(m,'err','Please enter a valid email.');
     if(document.getElementById('spass').value.length<8) return show(m,'err','Password must be at least 8 characters.');
     if(document.getElementById('spass').value!==document.getElementById('sconf').value) return show(m,'err','Passwords do not match.');
     if(!document.getElementById('terms').checked) return show(m,'err','Please accept the terms to continue.');

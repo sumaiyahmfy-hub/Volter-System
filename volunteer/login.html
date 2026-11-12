@@ -19,9 +19,9 @@
     <div class="hero-body">
       <div class="tag">Malaysian Volunteer Centre</div>
       <h1>Give your time.<br>Grow your impact.</h1>
-      <p>Connect with meaningful causes, build new skills, and turn your university years into lasting change.</p>
+      <p>Connect with meaningful causes, build new skills, and turn your years into lasting change.</p>
       <div class="stats">
-        <div><strong>250</strong><span>student volunteers</span></div>
+        <div><strong>250</strong><span>volunteers</span></div>
         <div><strong>8</strong><span>community programs</span></div>
         <div><strong>1,240</strong><span>hours of impact</span></div>
       </div>
@@ -38,14 +38,14 @@
         <p class="sub">Sign in to find opportunities and keep track of the difference you make.</p>
         <div class="card">
           <div class="seg" data-role-group>
-            <button type="button" class="on" data-role="student">🎓 Student</button>
+            <button type="button" class="on" data-role="volunteer">🎓 Volunteer</button>
             <button type="button" data-role="admin">🛡️ Administrator</button>
           </div>
           <form id="loginForm" novalidate>
-            <label for="lemail">University email</label>
+            <label for="lemail">Email</label>
             <div class="field">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <input id="lemail" type="email" placeholder="name@northbridge.edu" autocomplete="email">
+              <input id="lemail" type="email" placeholder="name@gmail.com" autocomplete="email">
             </div>
             <label for="lpass">Password</label>
             <div class="field">
@@ -57,13 +57,13 @@
             <button class="btn" type="submit">→ Login</button>
             <div class="msg" id="lmsg"></div>
           </form>
-          <p class="alt">New to Volter? <a class="link" href="sign-up.html">Create a student account</a></p>
-          <div class="secure">🛡️ Secure access with your university credentials</div>
+          <p class="alt">New to Volter? <a class="link" href="sign-up.html">Create an account</a></p>
+          <!-- <div class="secure">🛡️ Secure access with your university credentials</div> -->
         </div>
       </section>
 
     </div>
-    <div class="foot">© 2026 Northbridge University · Privacy policy · Terms of use</div>
+    <div class="foot">© 2026 Malaysian Volunteer Centre · Privacy policy · Terms of use</div>
   </main>
 </div>
 
@@ -81,13 +81,13 @@
     b.addEventListener('click',function(){
       document.querySelectorAll('[data-role]').forEach(function(x){x.classList.remove('on')});
       b.classList.add('on');
-      document.getElementById('lemail').placeholder=b.dataset.role==='admin'?'staff@northbridge.edu':'name@northbridge.edu';
+      document.getElementById('lemail').placeholder=b.dataset.role==='admin'?'name@gmail.com':'name@gmail.com';
     });
   });
   document.getElementById('loginForm').addEventListener('submit',function(e){
     e.preventDefault();
     var m=document.getElementById('lmsg');
-    if(!re.test(document.getElementById('lemail').value)) return show(m,'err','Please enter a valid university email.');
+    if(!re.test(document.getElementById('lemail').value)) return show(m,'err','Please enter a valid email.');
     if(!document.getElementById('lpass').value) return show(m,'err','Please enter your password.');
     show(m,'ok','Signed in. Redirecting...');var r=document.querySelector('[data-role].on');setTimeout(function(){window.location.href=(r&&r.dataset.role==='admin')?'../admin/admin-dashboard.html':'volunteer-dashboard.html';},700);
   });
